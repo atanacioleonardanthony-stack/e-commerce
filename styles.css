@@ -362,7 +362,8 @@ FEATURES
   cursor: not-allowed;
 }
 
-.book:hover .book__img {
+.book:hover .book__img,
+.book__recent:hover .book__img {
   transform: scale(1.03);
 }
 
@@ -504,16 +505,21 @@ TABLETS RESPONSIVENESS
   h1 {
     font-size: 40px;
   }
+
   h2 {
     font-size: 26px;
   }
+
   button {
     font-size: 18px;
   }
+
   .header__description {
     padding: 0 24px;
   }
-  .book {
+
+  .book,
+  .book__recent {
     width: 50%;
   }
 }
@@ -527,10 +533,6 @@ PHONE RESPONSIVENESS
 @media (max-width: 550px) {
   .nav__link {
     display: none;
-    .book,
-    .book__recent {
-      width: 50%;
-    }
   }
 
   .btn__menu {
